@@ -194,5 +194,3 @@ Para llevarlo un paso más allá, pídeles que añadan otro campo al formulario,
 1.  Un campo llamado **"Empresa"**.
 2.  Modificar la vista (`views.py`) para capturar este nuevo dato (`request.POST.get('empresa')`).
 3.  Modificar la carta generada para incluir el nombre de la empresa.
-
-¿Quieres una práctica final que incorpore modelos y bases de datos (aunque muy sencilla)?
