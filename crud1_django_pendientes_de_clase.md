@@ -17,10 +17,10 @@ Un **CRUD** (**C**reate, **R**ead, **U**pdate, **D**elete) es una aplicación we
 
 ## Paso 1: Crear el entorno virtual, el proyecto y la aplicación
 
+Crea una carpeta con el nombre CRUD1, luego inicia Visual Studio Code, abre la carpeta. 
 Abre una terminal en una carpeta de trabajo nueva y ejecuta los siguientes comandos:
 
 ```bash
-mkdir agenda_bachillerato && cd agenda_bachillerato
 python -m venv .venv
 
 # Activar entorno virtual en Windows:
