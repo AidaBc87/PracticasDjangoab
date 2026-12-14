@@ -1,4 +1,4 @@
-# Práctica guiada: Mi Agenda Escolar con Django
+# Práctica: Mi Agenda Escolar con Django
 
 **Objetivo:** Crear una página web funcional que muestre tareas guardadas en una base de datos usando **Modelos, Vistas, Plantillas y URLs**.
 
